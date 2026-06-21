@@ -1,0 +1,264 @@
+@media (max-width:850px) {
+
+    body{
+        max-width: 99vw;
+    }
+
+    .home-main-right .img {
+        display: none;
+    }
+
+    nav .nav {
+        height: 80px;
+        max-width: 90%;
+        z-index: 999;
+    }
+
+    .nav-left {
+        min-width: 90%;
+        z-index: 100;
+    }
+
+    .nav-name {
+        font-size: 1.5rem;
+        padding-left: 12px;
+    }
+
+    .nav-logo img {
+        height: 45px;
+    }
+
+    .nav-right {
+        display: inline;
+        position: absolute;
+        border-radius: 8px;
+        min-width: 100%;
+        top: 80px;
+        right: 23px;
+        z-index: 0;
+        transition: all 0.5s ease-in;
+    }
+
+    .nav-manu {
+        transform: translate(0, -383px);
+    }
+
+    .nav-right ul {
+        backdrop-filter: blur(14px);
+        background-color: rgba(10, 10, 10, 0.575);
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        position: relative;
+        font-size: 1.1rem;
+        border-bottom-left-radius: 9px;
+        border-bottom-right-radius: 9px;
+        padding: 3px;
+        z-index: 0;
+    }
+
+    .nav-right ul li {
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        margin: 1px 0px;
+        background-color: rgba(10, 10, 10, 0.938);
+        border: 1px solid rgb(63, 65, 81);
+        border-radius: 12px;
+        text-align: center;
+        padding: 16px;
+        font-size: 1.1rem;
+        width: 100%;
+    }
+
+    .nav-right ul li a {
+        color: #ffffff;
+
+    }
+
+    .contact-btn {
+        display: none;
+    }
+
+    .manu .hamburger-svg {
+        display: inline;
+    }
+
+    .container .home-main {
+        padding-top: 40px;
+        width: 95vw;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .home-main-left {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-main-left p {
+        text-align: center;
+        width: 380px;
+        padding: 18px 0;
+        color: rgb(200, 200, 200);
+        font-size: 1rem;
+    }
+
+    .home-main-left .name {
+        font-size: 2.5rem;
+        font-weight: bold;
+    }
+
+    .nic-name {
+        font-size: 1.3rem;
+        color: rgb(200, 200, 200);
+    }
+
+    .home-main-right {
+        width: 499px;
+    }
+
+    .stats-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    #Projects {
+        width: 95vw;
+        padding-bottom: 12px;
+    }
+
+    .projects-main-heading {
+        margin-top: 25px;
+        margin-bottom: 3px;
+        padding: 18px;
+        font-size: 1.2rem;
+    }
+
+    .projects-box {
+        margin-bottom: 8px;
+        height: 205px;
+    }
+
+    .reviews-main {
+        width: 90vw;
+    }
+
+    .reviews-main-heading {
+        padding: 0px;
+        font-size: 1.2rem;
+        line-height: normal;
+    }
+
+    .review-box {
+        padding: 18px;
+        height: 280px;
+        font-size: 1rem;
+    }
+
+    .review-id-img {
+        width: 18%;
+    }
+
+    .pricing-main {
+        width: 90vw;
+    }
+
+    .pricing-main-heading {
+        margin-top: 40px;
+        margin-bottom: 20px;
+        padding: 0px;
+        font-size: 1.2rem;
+    }
+
+    /* Contact box */
+    .contact-main {
+        width: 90vw;
+    }
+
+    .contact-main-right {
+        min-width: 360px;
+        border-radius: 18px;
+        padding: 23px;
+    }
+
+    .form input {
+        font-size: 0.9rem;
+        margin-bottom: 21px;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    .contact-main-heading {
+        margin-top: 45px;
+        margin-bottom: 23px;
+        padding: 0px;
+        font-size: 1.2rem;
+    }
+
+    .contact-main {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .contact-subheading {
+        margin-top: 9px;
+        font-size: 1.2rem;
+        padding-bottom: 0px;
+    }
+
+    .contact-main-left {
+        min-width: 350px;
+        height: 444px;
+    }
+
+    .contact-main-left .box {
+        margin: 12px 0px;
+        color: rgb(225, 225, 225);
+    }
+
+    #Contact {
+        margin: 12px;
+    }
+
+
+    .footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 99%;
+        margin: auto;
+    }
+
+    .column {
+        min-width: 123px;
+        max-width: 30%;
+        margin: 8px;
+        padding: 0px;
+    }
+
+    .footer-subheading {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    .footer-links {
+        padding: 0px 6px;
+    }
+
+    .footer-links ul li {
+        padding: 5px 0px;
+        font-size: 0.8rem;
+    }
+
+    .copyright-footer {
+        height: 55px;
+        font-size: 0.7rem;
+    }
+
+}

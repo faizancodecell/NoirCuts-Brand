@@ -1,0 +1,25 @@
+/* Projects part CSS */
+
+#Projects {
+    /* background-color: rgba(98, 87, 255, 0.078); */
+    padding-top: 78px;
+    width: 90vw;
+    border-radius: 18px;
+    padding-bottom: 23px;
+    margin: auto;
+}
+
+.projects-main-heading {
+    margin-top: 55px;
+    margin-bottom: 23px;
+    width: 100%;
+    padding: 34px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.projects-main-heading h1 {
+    background-image: linear-gradient(135deg, #ffffff 0%, #78d4ff 50%, #ffffff 100%);
+    background-clip: text;
+    color: transparent;
+}

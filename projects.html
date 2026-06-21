@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoirCuts</title>
+  <link rel="shortcut icon" href="logofile/My-logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/utility.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/project.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <style>
+    .container-p {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .section-title {
+      margin: 40px 0 20px;
+      font-size: 28px;
+    }
+
+    .slider-wrapper {
+      position: relative;
+      max-width: 900px;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .slider {
+      display: flex;
+      transition: transform 0.4s ease;
+    }
+
+    .slide {
+      min-width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Long Videos */
+    .youtube-video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background-size: cover;
+      background-position: center;
+      border-radius: 12px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    /* Reels */
+    .youtube-reel {
+      width: 300px;
+      aspect-ratio: 9/16;
+      background-size: cover;
+      background-position: center;
+      border-radius: 15px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    /* Play Button */
+    .youtube-video::after,
+    .youtube-reel::after {
+      content: "▶";
+      font-size: 34px;
+      color: white;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.7);
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+
+    /* Hide icon when playing */
+    .youtube-video.playing::after,
+    .youtube-reel.playing::after {
+      display: none;
+    }
+
+    /* Labels */
+    .video-label {
+      margin-top: 10px;
+      font-size: 16px;
+      background: #222;
+      padding: 6px 14px;
+      border-radius: 18px;
+    }
+
+    /* Buttons */
+    .btn-p {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.332);
+      border: none;
+      color: white;
+      font-size: 25px;
+      padding: 8px 15px;
+      cursor: pointer;
+      border-radius: 50%;
+      z-index: 10;
+    }
+
+    .btn-p-left {
+      left: 10px;
+    }
+
+    .btn-p-right {
+      right: 10px;
+    }
+
+    .btn-p:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .youtube-video,
+    .youtube-reel {
+      border-radius: 20px;
+      overflow: hidden;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="color-one"></div>
+    <div class="color-two"></div>
+
+    <!-- nav part -->
+
+    <nav>
+      <div class="nav flex-center m-auto">
+        <div class="nav-left">
+          <div class="manu flex-center">
+            <div class="cross-svg"><img src="logofile/close.svg" alt=""></div>
+            <div class="hamburger-svg"><img src="logofile/hamburger.svg" alt=""></div>
+          </div>
+          <div class="nav-logo"><a href="index.html"><img src="logofile/My-logo.png" alt=""></a></div>
+          <div class="nav-name">NoirCuts</div>
+        </div>
+        <div class="nav-right nav-manu flex">
+          <ul class="flex-center">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#Projects">Portfolio</a></li>
+            <a class="contact-btn" href="#Contact">Contact Me</a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Projects main part -->
+
+    <main id="Projects">
+      <div class="projects-main-heading flex-center">
+        <h1>Portfolio</h1>
+      </div>
+      <div class="container-p">
+
+        <h1 class="section-title">Explainer Videos</h1>
+
+        <div class="slider-wrapper">
+          <button class="btn-p btn-p-left" id="prevLong">❮</button>
+          <button class="btn-p btn-p-right" id="nextLong">❯</button>
+
+          <div class="slider" id="longSlider">
+
+            <div class="slide">
+              <div class="youtube-video" data-id="Adz-7nqC5B0"></div>
+              <div class="video-label">Career Guide</div>
+            </div>
+
+            <div class="slide">
+              <div class="youtube-video" data-id="oH_dpSrtgCc"></div>
+              <div class="video-label">Stock Market Basics</div>
+            </div>
+
+            <div class="slide">
+              <div class="youtube-video" data-id="fB7aNLuAqtM"></div>
+              <div class="video-label">Engineering Explained</div>
+            </div>
+
+            <div class="slide">
+              <div class="youtube-video" data-id="J_6zUlJ7qbE"></div>
+              <div class="video-label">Complete Car Guide</div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <h1 class="section-title">Reels (Short Form)</h1>
+
+        <div class="slider-wrapper">
+          <button class="btn-p btn-p-left" id="prevReel">❮</button>
+          <button class="btn-p btn-p-right" id="nextReel">❯</button>
+
+          <div class="slider" id="reelSlider">
+
+            <div class="slide">
+              <div class="youtube-reel" data-id="bNOzkPgJrmM"></div>
+              <div class="video-label">Quick Career Tip</div>
+            </div>
+
+            <div class="slide">
+              <div class="youtube-reel" data-id="WLbOqMJBj2s"></div>
+              <div class="video-label">Stock Market Fact</div>
+            </div>
+            <div class="slide">
+              <div class="youtube-reel" data-id="GtvK1_Os0CU"></div>
+              <div class="video-label">Stock Market Fact</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Contact main part -->
+
+  <main id="Contact">
+    <div class="contact-main-heading flex-center">
+      <h1>Contact Us</h1>
+    </div>
+    <div class="contact-main m-auto flex-center ">
+
+      <div class="contact-main-right">
+        <form id="contact-form">
+          <div class="form flex">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <input type="text" name="phone" placeholder="Your Phone (Optional)">
+
+            <!-- <input type="tel" name="phone" placeholder="Your Number"> -->
+
+            <textarea name="message" placeholder="Your Message" required></textarea>
+
+            <p id="send_info"></p>
+
+            <div>
+              <button type="submit" class="button">Send Message</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+      <div class="contact-main-left">
+        <div class="contact-subheading">Let's Talk About Your Project</div>
+        <div class="box">
+          <p>Have a project in mind? I'd love to hear about it and discuss how I can help bring your
+            vision to life.</p>
+        </div>
+        <div class="box flex">
+          <div class="contact-logo flex-center"><img src="logofile/email.png" alt="img"></div>
+          <div class="contact-content">
+            <div class="name">Email</div>
+            <div class="address">info@noircuts.com</div>
+          </div>
+        </div>
+        <div class="box flex">
+          <div class="contact-logo flex-center"><img src="logofile/phone.png" alt="img"></div>
+          <div class="contact-content">
+            <div class="name">Phone</div>
+            <div class="address">+92 325-6460134</div>
+          </div>
+        </div>
+        <div class="box flex">
+          <div class="contact-logo flex-center"><img src="logofile/location.png" alt="img"></div>
+          <div class="contact-content">
+            <div class="name">Location</div>
+            <div class="address">Multan,Punjab,Pakistan</div>
+          </div>
+        </div>
+        <div class="link-box flex">
+          <div class="social-links flex align-center">
+            <a target="_blank" class="flex-center"
+              href="https://www.facebook.com/profile.php?id=61579338262220&mibextid=ZbWKwL"><img
+                src="logofile/facebook.png" alt=""></a>
+            <a target="_blank" class="flex-center"
+              href="https://www.instagram.com/faizan_developer651?igsh=ZGUzMzM3NWJiOQ=="><img
+                src="logofile/instagram.png" alt=""></a>
+            <a target="_blank" class="flex-center twitter" href="https://x.com/honey_codecell"><img
+                src="logofile/twitter.png" alt=""></a>
+            <a target="_blank" class="flex-center" href="https://wa.me/03068362867"><img src="logofile/whatsapp.png"
+                alt=""></a>
+            <!-- <a target="_blank" class="flex-center github" href="https://github.com/MrHoney-CodeCell"><img
+                src="logofile/github.png" alt=""></a> -->
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Thumbnail + Click Load
+    function initYouTube(selector) {
+      document.querySelectorAll(selector).forEach(box => {
+        const id = box.dataset.id;
+        box.style.backgroundImage = `url(https://img.youtube.com/vi/${id}/hqdefault.jpg)`;
+
+        box.addEventListener("click", () => {
+          if (box.classList.contains("playing")) return;
+
+          box.innerHTML = `
+      <iframe width="100%" height="100%"
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      frameborder="0"
+      allow="autoplay; encrypted-media"
+      allowfullscreen></iframe>
+      `;
+
+          box.classList.add("playing");
+        });
+      });
+    }
+
+    // Stop Videos
+    function stopVideos() {
+      document.querySelectorAll(".youtube-video,.youtube-reel").forEach(box => {
+        const id = box.dataset.id;
+        if (box.querySelector("iframe")) {
+          box.innerHTML = "";
+          box.style.backgroundImage = `url(https://img.youtube.com/vi/${id}/hqdefault.jpg)`;
+          box.classList.remove("playing");
+        }
+      });
+    }
+
+    // Slider Function
+    function initSlider(sliderId, prevBtn, nextBtn) {
+      const slider = document.getElementById(sliderId);
+      const slides = slider.children;
+      let index = 0;
+
+      function update() {
+        slider.style.transform = `translateX(-${index * 100}%)`;
+      }
+
+      document.getElementById(prevBtn).addEventListener("click", () => {
+        stopVideos();
+        index = (index - 1 + slides.length) % slides.length;
+        update();
+      });
+
+      document.getElementById(nextBtn).addEventListener("click", () => {
+        stopVideos();
+        index = (index + 1) % slides.length;
+        update();
+      });
+    }
+
+    initYouTube(".youtube-video");
+    initYouTube(".youtube-reel");
+
+    initSlider("longSlider", "prevLong", "nextLong");
+    initSlider("reelSlider", "prevReel", "nextReel");
+  </script>
+
+</body>
+
+</html>
